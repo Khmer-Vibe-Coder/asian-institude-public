@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #0f2a4a;
+  --color-primary-dark: #091a2e;
+  --color-primary-light: #1f426d;
+  --color-secondary: #c99700;
+  --color-secondary-dark: #997300;
+  --color-background: #ffffff;
+  --color-foreground: #171717;
+  --color-muted: #f3f4f6;
+  --color-muted-foreground: #6b7280;
+  --color-border: #e5e7eb;
+  
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle university border utility */
+.uni-border {
+  border: 1px solid var(--color-border);
+}

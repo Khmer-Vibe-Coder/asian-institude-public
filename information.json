@@ -1,0 +1,385 @@
+{
+  "institution_info": {
+    "name": {
+      "khmer": "វិទ្យាស្ថានអាស៊ី កម្ពុជា",
+      "english": "ASIAN INSTITUTE OF CAMBODIA"
+    },
+    "motto": {
+      "khmer": "សីលធម៌ បញ្ញា នវានុវត្តន៍ សហគ្រិនភាព",
+      "english": "Morality, Intelligence, Innovation, Entrepreneurship"
+    },
+    "levels_of_study": [
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់", "english": "Master Degree", "duration": { "khmer": "សិក្សារយៈពេល ២ឆ្នាំ", "english": "2 Years" } },
+      { "khmer": "បរិញ្ញាបត្រ", "english": "Bachelor Degree", "duration": { "khmer": "សិក្សារយៈពេល ៤ឆ្នាំ", "english": "4 Years" } },
+      { "khmer": "បរិញ្ញាបត្ររង", "english": "Associate Degree", "duration": { "khmer": "សិក្សារយៈពេល ២ឆ្នាំ", "english": "2 Years" } },
+      { "khmer": "សញ្ញាបត្របច្ចេកទេស និងវិជ្ជាជីវៈ ១ ២ ៣", "english": "TVET 1, 2, and 3", "duration": { "khmer": "-", "english": "-" } }
+    ]
+  },
+  "contact_and_branches": [
+    {
+      "branch_name": { "khmer": "ភ្នំពេញ", "english": "Phnom Penh" },
+      "address": { "khmer": "អាគារលេខ១២ ផ្លូវ២៧១ សង្កាត់ទឹកថ្លា ខណ្ឌសែនសុខ រាជធានីភ្នំពេញ", "english": "Building 12, Street 271, Sangkat Tuek Thla, Khan Sen Sok, Phnom Penh" },
+      "phone_numbers": [
+        "071 21 000 06",
+        "098 322 872",
+        "099 888 707",
+        "012 562 707"
+      ]
+    },
+    {
+      "branch_name": { "khmer": "ក្រចេះ", "english": "Kratie" },
+      "address": { "khmer": "ភូមិអូរឫស្សី២ សង្កាត់អូរឫស្សី ក្រុងក្រចេះ ខេត្តក្រចេះ", "english": "Ou Ruessei 2 Village, Sangkat Ou Ruessei, Kratie City, Kratie Province" },
+      "phone_numbers": [
+        "071 21 000 06",
+        "098 322 872",
+        "099 888 707",
+        "012 562 707"
+      ],
+      "email": "sopheap4anka@gmail.com",
+      "website": "www.aicambodia.com"
+    },
+    {
+      "branch_name": { "khmer": "មណ្ឌលគិរី", "english": "Mondulkiri" },
+      "address": { "khmer": "ភូមិស្វាយចេក សង្កាត់សុខដុម ក្រុងសែនមនោរម្យ ខេត្តមណ្ឌលគិរី", "english": "Svay Chek Village, Sangkat Sokdom, Sen Monorom City, Mondulkiri Province" },
+      "phone_numbers": [
+        "088 795 1777",
+        "071 21 000 06",
+        "012 562 707"
+      ]
+    },
+    {
+      "branch_name": { "khmer": "រតនគិរី", "english": "Ratanakiri" },
+      "address": { "khmer": "ភូមិទេសអន្លង់ សង្កាត់បឹងកន្សែង ក្រុងបានលុង ខេត្តរតនគិរី", "english": "Tes Anlong Village, Sangkat Boeung Kansaeng, Banlung City, Ratanakiri Province" },
+      "phone_numbers": [
+        "088 795 1777",
+        "071 21 000 06",
+        "012 562 707"
+      ]
+    },
+    {
+      "branch_name": { "khmer": "ស្ទឹងត្រែង", "english": "Stung Treng" },
+      "address": { "khmer": "ភូមិរាជានុកូល សង្កាត់ស្ទឹងត្រែង ក្រុងស្ទឹងត្រែង ខេត្តស្ទឹងត្រែង", "english": "Racha Nukul Village, Sangkat Stung Treng, Stung Treng City, Stung Treng Province" },
+      "phone_numbers": [
+        "088 795 1777",
+        "071 21 000 06",
+        "012 562 707"
+      ]
+    }
+  ],
+  "about_institute": {
+    "director_message_title": { "khmer": "សារលិខិត នាយកវិទ្យាស្ថានអាស៊ី កម្ពុជា", "english": "Message from the Director of AIC" },
+    "vision_and_mission": {
+      "vision": { "khmer": "ទស្សនវិស័យ៖ វិទ្យាស្ថានអាស៊ី កម្ពុជា នឹងក្លាយជាគ្រឹះស្ថានឧត្តមសិក្សាឈានមុខគេក្នុងការបណ្តុះបណ្តាលធនធានមនុស្សប្រកបដោយ គុណភាព សមត្ថភាព វិជ្ជាជីវៈ និងសីលធម៌ ដើម្បីឆ្លើយតបទៅនឹងតម្រូវការទីផ្សារការងារជាតិ និងអន្តរជាតិ។", "english": "Vision: AIC will become a leading higher education institution in training human resources with quality, competence, professionalism, and morality to meet the needs of the national and international labor market." },
+      "mission": { "khmer": "បេសកកម្ម៖ ដើម្បីសម្រេចបាននូវទស្សនវិស័យខាងលើ វិទ្យាស្ថានអាស៊ី កម្ពុជា បានដាក់ចេញនូវបេសកកម្មយ៉ាងច្បាស់លាស់។", "english": "Mission: To achieve the above vision, AIC has set out a clear mission." }
+    },
+    "goals": {
+      "title": { "khmer": "គោលដៅ", "english": "Goals" },
+      "points": [
+        { "khmer": "១. បណ្តុះបណ្តាលនិស្សិតឱ្យមានចំណេះដឹងទូលំទូលាយ ទាំងទ្រឹស្តី និងការអនុវត្តជាក់ស្តែង។", "english": "1. Train students to have broad knowledge in both theory and practice." },
+        { "khmer": "២. បញ្ជ្រាបចំណេះដឹងផ្នែកភាសាអង់គ្លេស និងកុំព្យូទ័រដល់និស្សិតគ្រប់ជំនាញ។", "english": "2. Integrate English and computer skills for students in all majors." },
+        { "khmer": "៣. ជំរុញឱ្យនិស្សិតមានគំនិតច្នៃប្រឌិត និងការស្រាវជ្រាវបែបវិទ្យាសាស្ត្រ។", "english": "3. Encourage students to be creative and conduct scientific research." },
+        { "khmer": "៤. ផ្តល់ឱកាសដល់និស្សិតក្នុងការចុះកម្មសិក្សានៅតាមបណ្តាក្រុមហ៊ុន រោងចក្រ សហគ្រាស ទាំងក្នុង និងក្រៅប្រទេស។", "english": "4. Provide opportunities for students to intern at companies, factories, and enterprises both domestically and internationally." },
+        { "khmer": "៥. បណ្តុះស្មារតីនិស្សិតឱ្យមានសីលធម៌ មេត្តា ករុណា និងភាពជាអ្នកដឹកនាំ ព្រមទាំងការទទួលខុសត្រូវខ្ពស់។", "english": "5. Cultivate a spirit of morality, compassion, leadership, and high responsibility." },
+        { "khmer": "៦. លើកកម្ពស់គុណភាពអប់រំ និងផ្តល់សេវាកម្មសិក្សាប្រកបដោយប្រសិទ្ធភាព និងតម្លាភាព។", "english": "6. Enhance the quality of education and provide efficient and transparent academic services." },
+        { "khmer": "៧. សហការជាមួយដៃគូជាតិ និងអន្តរជាតិ ដើម្បីពង្រីកសក្តានុពលនៃការអប់រំ និងការស្រាវជ្រាវ។", "english": "7. Collaborate with national and international partners to expand education and research potential." },
+        { "khmer": "៨. បង្កើតមជ្ឈមណ្ឌលស្រាវជ្រាវ និងអភិវឌ្ឍន៍ ដើម្បីគាំទ្រដល់ការសិក្សា និងការអនុវត្តការងារ។", "english": "8. Establish a Research and Development Center to support study and work implementation." },
+        { "khmer": "៩. ផ្តល់ឱកាសការងារដល់និស្សិតបន្ទាប់ពីបញ្ចប់ការសិក្សា។", "english": "9. Provide employment opportunities to students after graduation." },
+        { "khmer": "១០. រួមចំណែកក្នុងការអភិវឌ្ឍសង្គម និងសេដ្ឋកិច្ចជាតិ តាមរយៈការបណ្តុះបណ្តាលធនធានមនុស្សប្រកបដោយគុណភាព។", "english": "10. Contribute to national social and economic development through quality human resource training." }
+      ]
+    }
+  },
+  "opportunities": {
+    "study_tours_abroad": {
+      "title": { "khmer": "ឱកាសទស្សនកិច្ចសិក្សានៅក្រៅប្រទេស", "english": "Study Tours Abroad Opportunities" },
+      "details": [
+        { "khmer": "និស្សិតមានឱកាសទទួលបានការចុះកម្មសិក្សានៅក្រៅប្រទេសជាច្រើន ដែលមានដូចជា ប្រទេសចិន កូរ៉េ ជប៉ុន ថៃ ឡាវ វៀតណាម សិង្ហបុរី ម៉ាឡេស៊ី ជាដើម។", "english": "Students have the opportunity to intern in many countries abroad, such as China, Korea, Japan, Thailand, Laos, Vietnam, Singapore, Malaysia, etc." },
+        { "khmer": "និស្សិតមានឱកាសទទួលបានអាហារូបករណ៍ទៅបន្តការសិក្សានៅក្រៅប្រទេស ព្រមទាំងមានឱកាសចូលរួមសន្និសីទអន្តរជាតិផ្សេងៗ។", "english": "Students have the opportunity to receive scholarships to continue their studies abroad and participate in various international conferences." }
+      ]
+    },
+    "jobs_inside_and_outside_country": {
+      "title": { "khmer": "ឱកាសការងារនៅក្នុង និង ក្រៅប្រទេស", "english": "Job Opportunities Inside and Outside the Country" },
+      "details": [
+        { "khmer": "និស្សិតកំពុងសិក្សានៅវិទ្យាស្ថានអាស៊ី កម្ពុជា អាចទទួលបានការងារធ្វើនៅតាមបណ្តាក្រុមហ៊ុន ធនាគារ គ្រឹះស្ថានមីក្រូហិរញ្ញវត្ថុ អង្គការក្រៅរដ្ឋាភិបាល ដែលមានប្រាក់ខែចាប់ពី ៣០០ដុល្លារ ដល់ ១០០០ដុល្លារ ក្នុងមួយខែ។", "english": "Students currently studying at AIC can get jobs at companies, banks, microfinance institutions, and NGOs with salaries ranging from $300 to $1000 per month." },
+        { "khmer": "និស្សិតដែលបានបញ្ចប់ការសិក្សាពីវិទ្យាស្ថានអាស៊ី កម្ពុជា មានឱកាសទៅធ្វើការនៅតាមបណ្តាក្រុមហ៊ុននៅប្រទេសជប៉ុន ដោយទទួលបានប្រាក់ខែចាប់ពី ១៥០០ដុល្លារ ដល់ ២៥០០ដុល្លារ ក្នុងមួយខែ។", "english": "Graduates from AIC have the opportunity to work in companies in Japan with salaries ranging from $1500 to $2500 per month." },
+        { "khmer": "វិទ្យាស្ថានអាស៊ី កម្ពុជា មានក្រុមហ៊ុន និងសហគ្រាសជាដៃគូសហប្រតិបត្តិការជាច្រើន ដើម្បីត្រៀមទទួលនិស្សិតចូលធ្វើការ។", "english": "AIC has many partner companies and enterprises ready to employ our students." }
+      ]
+    }
+  },
+  "curricula": {
+    "international-business": {
+      "major": { "english": "International Business", "khmer": "ពាណិជ្ជកម្មអន្តរជាតិ" },
+      "college": { "english": "College of Business Administration", "khmer": "មហាវិទ្យាល័យគ្រប់គ្រងពាណិជ្ជកម្ម" },
+      "degree": { "english": "Bachelor of Business Administration", "khmer": "បរិញ្ញាបត្រគ្រប់គ្រងពាណិជ្ជកម្ម" },
+      "duration": { "english": "4 Years (8 Semesters)", "khmer": "៤ ឆ្នាំ (៨ វគ្គ)" },
+      "description": {
+        "english": "The International Business program prepares students for careers in the global marketplace. You will develop a strong foundation in trade, finance, cross-cultural management, and international marketing — equipping you to lead and compete in today's interconnected economy.",
+        "khmer": "កម្មវិធីពាណិជ្ជកម្មអន្តរជាតិ រៀបចំសិស្សឱ្យប្រកួតប្រជែងនៅក្នុងទីផ្សារពិភពលោក។ សិស្សនឹងទទួលបាននូវចំណេះដឹងគ្រឹះស្ទាំអំពីពាណិជ្ជកម្ម ហិរញ្ញវត្ថុ ការគ្រប់គ្រងឆ្លងវប្បធម៌ និងទីផ្សារអន្តរជាតិ — ដើម្បីដឹកនាំ និងប្រកួតប្រជែងក្នុងសេដ្ឋកិច្ចសកលសម័យថ្មី។"
+      },
+      "semesters": [
+        {
+          "label": { "english": "Semester I", "khmer": "វគ្គទី ១" },
+          "courses": [
+            { "code": "ENG 101", "name": { "english": "Academic English I", "khmer": "ភាសាអង់គ្លេសសិក្សា I" } },
+            { "code": "KHM 101", "name": { "english": "Khmer Studies I", "khmer": "ខ្មែរសិក្សា I" } },
+            { "code": "BUS 101", "name": { "english": "Introduction to Business", "khmer": "គ្រឹះនៃពាណិជ្ជកម្ម" } },
+            { "code": "ECO 101", "name": { "english": "Introductory Economics", "khmer": "សេដ្ឋវិទ្យាបឋម" } },
+            { "code": "MAT 101", "name": { "english": "Business Mathematics", "khmer": "គណិតវិទ្យាពាណិជ្ជកម្ម" } },
+            { "code": "ITR 101", "name": { "english": "Introduction to IT", "khmer": "គ្រឹះព័ត៌មានវិទ្យា" } }
+          ]
+        },
+        {
+          "label": { "english": "Semester II", "khmer": "វគ្គទី ២" },
+          "courses": [
+            { "code": "ENG 102", "name": { "english": "Academic English II", "khmer": "ភាសាអង់គ្លេសសិក្សា II" } },
+            { "code": "KHM 102", "name": { "english": "Khmer Studies II", "khmer": "ខ្មែរសិក្សា II" } },
+            { "code": "ACC 101", "name": { "english": "Principles of Accounting", "khmer": "គោលការណ៍គណនេយ្យ" } },
+            { "code": "ECO 102", "name": { "english": "Microeconomics", "khmer": "ខ្នាតតូចសេដ្ឋវិទ្យា" } },
+            { "code": "MGT 101", "name": { "english": "Principles of Management", "khmer": "គោលការណ៍គ្រប់គ្រង" } },
+            { "code": "LAW 101", "name": { "english": "Business Law I", "khmer": "ច្បាប់ពាណិជ្ជកម្ម I" } }
+          ]
+        },
+        {
+          "label": { "english": "Semester III", "khmer": "វគ្គទី ៣" },
+          "courses": [
+            { "code": "ENG 201", "name": { "english": "Business English I", "khmer": "អង់គ្លេសពាណិជ្ជកម្ម I" } },
+            { "code": "ECO 201", "name": { "english": "Macroeconomics", "khmer": "ខ្នាតធំសេដ្ឋវិទ្យា" } },
+            { "code": "MKT 101", "name": { "english": "Principles of Marketing", "khmer": "គោលការណ៍ទីផ្សារ" } },
+            { "code": "FIN 101", "name": { "english": "Financial Management I", "khmer": "គ្រប់គ្រងហិរញ្ញវត្ថុ I" } },
+            { "code": "STA 101", "name": { "english": "Business Statistics", "khmer": "ស្ថិតិពាណិជ្ជកម្ម" } },
+            { "code": "LAW 102", "name": { "english": "Business Law II", "khmer": "ច្បាប់ពាណិជ្ជកម្ម II" } }
+          ]
+        },
+        {
+          "label": { "english": "Semester IV", "khmer": "វគ្គទី ៤" },
+          "courses": [
+            { "code": "ENG 202", "name": { "english": "Business English II", "khmer": "អង់គ្លេសពាណិជ្ជកម្ម II" } },
+            { "code": "IBS 201", "name": { "english": "International Trade", "khmer": "ពាណិជ្ជកម្មអន្តរជាតិ" } },
+            { "code": "MKT 201", "name": { "english": "International Marketing", "khmer": "ទីផ្សារអន្តរជាតិ" } },
+            { "code": "FIN 102", "name": { "english": "Financial Management II", "khmer": "គ្រប់គ្រងហិរញ្ញវត្ថុ II" } },
+            { "code": "HRM 101", "name": { "english": "Human Resource Management", "khmer": "គ្រប់គ្រងធនធានមនុស្ស" } },
+            { "code": "ACC 201", "name": { "english": "Cost Accounting", "khmer": "គណនេយ្យថ្លៃដើម" } }
+          ]
+        },
+        {
+          "label": { "english": "Semester V", "khmer": "វគ្គទី ៥" },
+          "courses": [
+            { "code": "IBS 301", "name": { "english": "Global Business Environment", "khmer": "បរិស្ថានពាណិជ្ជកម្មសកល" } },
+            { "code": "IBS 302", "name": { "english": "Export & Import Management", "khmer": "គ្រប់គ្រងនាំចេញ-នាំចូល" } },
+            { "code": "MKT 301", "name": { "english": "Consumer Behavior", "khmer": "អាកប្បកិរិយាអ្នកប្រើប្រាស់" } },
+            { "code": "FIN 301", "name": { "english": "International Finance", "khmer": "ហិរញ្ញវត្ថុអន្តរជាតិ" } },
+            { "code": "ENT 301", "name": { "english": "Entrepreneurship", "khmer": "សហគ្រិនភាព" } },
+            { "code": "LOG 301", "name": { "english": "Supply Chain & Logistics", "khmer": "ខ្សែច្រវ៉ាក់ផ្គត់ផ្គង់ និងដឹកជញ្ជូន" } }
+          ]
+        },
+        {
+          "label": { "english": "Semester VI", "khmer": "វគ្គទី ៦" },
+          "courses": [
+            { "code": "IBS 401", "name": { "english": "Cross-Cultural Management", "khmer": "គ្រប់គ្រងឆ្លងវប្បធម៌" } },
+            { "code": "IBS 402", "name": { "english": "Foreign Direct Investment", "khmer": "វិនិយោគផ្ទាល់បរទេស" } },
+            { "code": "DIG 401", "name": { "english": "Digital Business Strategy", "khmer": "យុទ្ធសាស្ត្រពាណិជ្ជកម្មឌីជីថល" } },
+            { "code": "MGT 401", "name": { "english": "Strategic Management", "khmer": "គ្រប់គ្រងយុទ្ធសាស្ត្រ" } },
+            { "code": "RES 401", "name": { "english": "Business Research Methods", "khmer": "វិធីសាស្ត្រស្រាវជ្រាវពាណិជ្ជកម្ម" } },
+            { "code": "ETH 401", "name": { "english": "Business Ethics", "khmer": "សីលធម៌ពាណិជ្ជកម្ម" } }
+          ]
+        },
+        {
+          "label": { "english": "Semester VII", "khmer": "វគ្គទី ៧" },
+          "courses": [
+            { "code": "IBS 501", "name": { "english": "ASEAN Economic Community", "khmer": "សហគមន៍សេដ្ឋកិច្ចអាស៊ាន" } },
+            { "code": "IBS 502", "name": { "english": "International Negotiation", "khmer": "ការចរចាអន្តរជាតិ" } },
+            { "code": "PRJ 501", "name": { "english": "Project Management", "khmer": "គ្រប់គ្រងគម្រោង" } },
+            { "code": "INT 501", "name": { "english": "Internship I", "khmer": "កម្មសិក្សា I" } }
+          ]
+        },
+        {
+          "label": { "english": "Semester VIII", "khmer": "វគ្គទី ៨" },
+          "courses": [
+            { "code": "INT 502", "name": { "english": "Internship II", "khmer": "កម្មសិក្សា II" } },
+            { "code": "THE 501", "name": { "english": "Thesis / Capstone Project", "khmer": "និក្ខេបបទ / គម្រោងចុងក្រោយ" } }
+          ]
+        }
+      ]
+    }
+  },
+  "academic_programs": {
+    "master_programs": [
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់នីតិឯកជន", "english": "Master of Private Law" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់នីតិសាធារណៈ", "english": "Master of Public Law" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់រដ្ឋបាលសាធារណៈ", "english": "Master of Public Administration" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់ភាសាអង់គ្លេស", "english": "Master of Arts in English" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់គ្រប់គ្រងការអភិវឌ្ឍ", "english": "Master in Development Management" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់វិទ្យាសាស្ត្រកសិកម្ម", "english": "Master of Science in Agriculture" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់វិទ្យាសាស្ត្រអប់រំ", "english": "Master of Education Science" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់គ្រប់គ្រងពាណិជ្ជកម្ម", "english": "Master of Business Administration" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់ការគ្រប់គ្រងទូទៅ", "english": "Master of General Management" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់ព័ត៌មានវិទ្យា", "english": "Master of Information Technology" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់ហិរញ្ញវត្ថុ និងគណនេយ្យ", "english": "Master of Finance & Accounting" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់សវនកម្ម", "english": "Master of Auditing" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់ស្ថាបត្យកម្ម", "english": "Master of Architecture" },
+      { "khmer": "បរិញ្ញាបត្រជាន់ខ្ពស់អភិវឌ្ឍន៍សេដ្ឋកិច្ច", "english": "Master of Economics Development" }
+    ],
+    "bachelor_programs_by_college": [
+      {
+        "college_name": { "khmer": "មហាវិទ្យាល័យគ្រប់គ្រងពាណិជ្ជកម្ម", "english": "College of Business Administration" },
+        "degrees": [
+          { "khmer": "ពាណិជ្ជកម្មអន្តរជាតិ", "english": "International Business" },
+          { "khmer": "ទីផ្សារអន្តរជាតិ", "english": "International Marketing" },
+          { "khmer": "ការគ្រប់គ្រងទូទៅ", "english": "General Management" },
+          { "khmer": "អភិវឌ្ឍន៍សេដ្ឋកិច្ច", "english": "Economic Development" },
+          { "khmer": "ហិរញ្ញវត្ថុ និងធនាគារ", "english": "Finance and Banking" },
+          { "khmer": "ធនាគារឌីជីថល និងបច្ចេកវិទ្យាហិរញ្ញវត្ថុ", "english": "Digital Banking and FinTech" },
+          { "khmer": "ធុរកិច្ចឌីជីថល និងនវានុវត្តន៍", "english": "Digital Business and Innovation" },
+          { "khmer": "ទីផ្សារឌីជីថល", "english": "Digital Marketing" },
+          { "khmer": "គណនេយ្យ", "english": "Accounting" },
+          { "khmer": "ការគ្រប់គ្រងធនធានមនុស្ស", "english": "Human Resource Management" },
+          { "khmer": "ទេសចរណ៍", "english": "Tourism" }
+        ]
+      },
+      {
+        "college_name": { "khmer": "មហាវិទ្យាល័យនីតិសាស្ត្រ", "english": "College of Law" },
+        "degrees": [
+          { "khmer": "នីតិសាធារណៈ", "english": "Public Law" },
+          { "khmer": "នីតិឯកជន", "english": "Private Law" },
+          { "khmer": "រដ្ឋបាលសាធារណៈ", "english": "Public Administration" },
+          { "khmer": "វិទ្យាសាស្ត្រនយោបាយ", "english": "Political Science" },
+          { "khmer": "ទំនាក់ទំនងអន្តរជាតិ", "english": "International Relations" }
+        ]
+      },
+      {
+        "college_name": { "khmer": "មហាវិទ្យាល័យសិល្បៈ មនុស្សសាស្ត្រ និងភាសាបរទេស", "english": "College of Arts, Humanities & Foreign Languages" },
+        "degrees": [
+          { "khmer": "ភាសាអង់គ្លេសសម្រាប់បង្រៀន", "english": "Teaching English as a Foriegn Language" },
+          { "khmer": "ភាសាអង់គ្លេសសម្រាប់ទំនាក់ទំនង", "english": "English for Communication" },
+          { "khmer": "ភាសាអង់គ្លេសសម្រាប់បកប្រែ", "english": "English for Translation" },
+          { "khmer": "ទំនាក់ទំនងអន្តរជាតិ", "english": "International Relations" },
+          { "khmer": "អក្សរសាស្ត្រខ្មែរ", "english": "Khmer Literature" }
+        ]
+      },
+      {
+        "college_name": { "khmer": "មហាវិទ្យាល័យកសិកម្ម", "english": "College of Agriculture" },
+        "degrees": [
+          { "khmer": "អភិវឌ្ឍន៍ជនបទ", "english": "Rural Development" },
+          { "khmer": "កសិកម្មសាស្ត្រ", "english": "Agronomy" },
+          { "khmer": "គ្រប់គ្រងធនធានធម្មជាតិ", "english": "Natural Resource Management" },
+          { "khmer": "គីមីចំណីអាហារ", "english": "Food Chemistry" },
+          { "khmer": "កែច្នៃចំណីអាហារ", "english": "Food Processing" },
+          { "khmer": "គ្រប់គ្រងសុវត្ថិភាពចំណីអាហារ", "english": "Food Safety Management" }
+        ]
+      },
+      {
+        "college_name": { "khmer": "មហាវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យា", "english": "College of Science and Technology" },
+        "degrees": [
+          { "khmer": "វិទ្យាសាស្ត្រទិន្នន័យ", "english": "Data Science" },
+          { "khmer": "បញ្ញាសិប្បនិម្មិត", "english": "Artificial Intelligence" },
+          { "khmer": "សន្តិសុខបណ្តាញសាយប័រ", "english": "Cyber-network Security" },
+          { "khmer": "វិទ្យាសាស្ត្រកុំព្យូទ័រ", "english": "Computer Science" },
+          { "khmer": "បណ្តាញកុំព្យូទ័រ", "english": "Computer Network" },
+          { "khmer": "វិស្វកម្មកុំព្យូទ័រ", "english": "Computer Engineering" }
+        ]
+      },
+      {
+        "college_name": { "khmer": "មហាវិទ្យាល័យវិស្វកម្មអគ្គិសនី និងអេឡិចត្រូនិច", "english": "College of Electrical Engineering and Electronics" },
+        "degrees": [
+          { "khmer": "អគ្គិសនី", "english": "Electrical Engineering" },
+          { "khmer": "វិស្វកម្មអេឡិចត្រូនិក", "english": "Electronic Engineering" }
+        ]
+      },
+      {
+        "college_name": { "khmer": "មហាវិទ្យាល័យវិស្វកម្មសំណង់", "english": "College of Civil Engineering" },
+        "degrees": [
+          { "khmer": "វិស្វកម្មសំណង់", "english": "Civil Engineering" },
+          { "khmer": "គ្រប់គ្រងសំណង់", "english": "Construction Engineering and Management" },
+          { "khmer": "វិស្វកម្មផ្លូវថ្នល់", "english": "Infrastructure Engineering" }
+        ]
+      }
+    ]
+  },
+  "study_schedules": {
+    "monday_to_friday": {
+      "khmer_label": "វេនសិក្សា ថ្ងៃចន្ទ ដល់ សុក្រ",
+      "english_label": "Study Shifts (Monday to Friday)",
+      "shifts": [
+        { "shift": { "khmer": "ព្រឹក", "english": "Morning" }, "time": "០៨:០០ - ១១:០០ (08:00 - 11:00)" },
+        { "shift": { "khmer": "រសៀល", "english": "Afternoon" }, "time": "១៤:០០ - ១៧:០០ (14:00 - 17:00)" },
+        { "shift": { "khmer": "យប់", "english": "Evening" }, "time": "១៧:៣០ - ២០:៣០ (17:30 - 20:30)" }
+      ]
+    },
+    "saturday_and_sunday": {
+      "khmer_label": "វេនសិក្សា ថ្ងៃសៅរ៍ ដល់ អាទិត្យ",
+      "english_label": "Study Shifts (Saturday to Sunday)",
+      "shifts": [
+        { "shift": { "khmer": "ព្រឹក", "english": "Morning" }, "time": "០៨:០០ - ១១:០០ (08:00 - 11:00)" },
+        { "shift": { "khmer": "រសៀល", "english": "Afternoon" }, "time": "១៤:០០ - ១៧:០០ (14:00 - 17:00)" }
+      ]
+    }
+  },
+  "intake_dates": [
+    { "intake": { "khmer": "លើកទី១", "english": "1st Intake" }, "date": { "khmer": "០១ ធ្នូ ២០២៣", "english": "01 Dec 2023" } },
+    { "intake": { "khmer": "លើកទី២", "english": "2nd Intake" }, "date": { "khmer": "០១ មករា ២០២៤", "english": "01 Jan 2024" } },
+    { "intake": { "khmer": "លើកទី៣", "english": "3rd Intake" }, "date": { "khmer": "០១ មីនា ២០២៤", "english": "01 Mar 2024" } }
+  ],
+  "tuition_fees_per_year": [
+    {
+      "campus": { "khmer": "រាជធានីភ្នំពេញ", "english": "Phnom Penh" },
+      "fees": {
+        "master_degree": "$550/year",
+        "bachelor_degree": "$450/year",
+        "associate_degree": "$400/year"
+      }
+    },
+    {
+      "campus": { "khmer": "ខេត្តក្រចេះ", "english": "Kratie" },
+      "fees": {
+        "master_degree": "$450/year",
+        "bachelor_degree": "$400/year",
+        "associate_degree": "$350/year"
+      }
+    },
+    {
+      "campus": { "khmer": "ខេត្តមណ្ឌលគិរី", "english": "Mondulkiri" },
+      "fees": {
+        "master_degree": "$450/year",
+        "bachelor_degree": "$400/year",
+        "associate_degree": "$350/year"
+      }
+    },
+    {
+      "campus": { "khmer": "ខេត្តរតនគិរី", "english": "Ratanakiri" },
+      "fees": {
+        "master_degree": "$450/year",
+        "bachelor_degree": "$400/year",
+        "associate_degree": "$350/year"
+      }
+    },
+    {
+      "campus": { "khmer": "ខេត្តស្ទឹងត្រែង", "english": "Stung Treng" },
+      "fees": {
+        "master_degree": "$450/year",
+        "bachelor_degree": "$400/year",
+        "associate_degree": "$350/year"
+      }
+    }
+  ],
+  "scholarship_conditions": {
+    "title": { "khmer": "លក្ខខណ្ឌអាហារូបករណ៍", "english": "Scholarship Conditions" },
+    "categories": [
+      {
+        "level": { "khmer": "ថ្នាក់បរិញ្ញាបត្រជាន់ខ្ពស់", "english": "Master Degree" },
+        "condition": { "khmer": "សម្រាប់និស្សិតប្រឡងជាប់បរិញ្ញាបត្រជាន់ខ្ពស់ ត្រូវបានផ្តល់អាហារូបករណ៍១០០% មានបន្ទប់ស្នាក់នៅ និងមានឱកាសទៅបន្តការសិក្សានៅក្រៅប្រទេស ព្រមទាំងមានការងារធ្វើបន្ទាប់ពីបញ្ចប់ការសិក្សា។", "english": "For students who pass the Master's exam, a 100% scholarship is provided, including accommodation, opportunities to study abroad, and job placement after graduation." }
+      },
+      {
+        "level": { "khmer": "ថ្នាក់បរិញ្ញាបត្រ", "english": "Bachelor Degree" },
+        "condition": { "khmer": "សម្រាប់និស្សិតប្រឡងជាប់បរិញ្ញាបត្រ ត្រូវបានផ្តល់អាហារូបករណ៍១០០% មានបន្ទប់ស្នាក់នៅ និងមានឱកាសទៅបន្តការសិក្សានៅក្រៅប្រទេស ព្រមទាំងមានការងារធ្វើបន្ទាប់ពីបញ្ចប់ការសិក្សា។", "english": "For students who pass the Bachelor's exam, a 100% scholarship is provided, including accommodation, opportunities to study abroad, and job placement after graduation." }
+      },
+      {
+        "level": { "khmer": "ថ្នាក់បរិញ្ញាបត្ររង", "english": "Associate Degree" },
+        "condition": { "khmer": "សម្រាប់និស្សិតប្រឡងជាប់បរិញ្ញាបត្ររង ត្រូវបានផ្តល់អាហារូបករណ៍១០០% ព្រមទាំងមានការងារធ្វើ។", "english": "For students who pass the Associate's exam, a 100% scholarship is provided along with job placement." }
+      }
+    ],
+    "note": { "khmer": "ប្រសិនបើមានការប្រែប្រួល ស្ថាប័ននឹងជូនដំណឹងតាមការជាក់ស្ដែង។ សូមអរគុណ។", "english": "If there are any changes, the institution will notify accordingly. Thank you." }
+  },
+  "admission_requirements": {
+    "title": { "khmer": "លក្ខខណ្ឌនៃការទទួលពាក្យចូលរៀន", "english": "Admission Requirements" },
+    "description": { "khmer": "វិទ្យាស្ថានអាស៊ី កម្ពុជា ត្រូវបានទទួលស្គាល់ដោយរាជរដ្ឋាភិបាលកម្ពុជា ជាគ្រឹះស្ថានឧត្តមសិក្សាឯកជន មានទីតាំងស្ថិតនៅ...", "english": "Asian Institute of Cambodia is recognized by the Royal Government of Cambodia as a private higher education institution located in..." }
+  }
+}
